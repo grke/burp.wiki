@@ -73,9 +73,9 @@ This is based on http://burp.grke.net/txt/baremetal-windows7.txt
     Remember this CD has the restore user password and private keys on it, so keep it secure.
         
 ## restore
-    ### boot the CD
+    boot the CD
     
-    ### create file system
+    create file system
         > diskpart
         DISKPART> select disk 0
         DISKPART> create partition primary
@@ -88,7 +88,7 @@ This is based on http://burp.grke.net/txt/baremetal-windows7.txt
         DISKPART> detail disk
         DISKPART> exit
 
-    ### run restore
+    run restore
         > x:
         > cd \BurpRestore
         
@@ -111,7 +111,7 @@ This is based on http://burp.grke.net/txt/baremetal-windows7.txt
         > shutdown /r
             takes very long to actually shut down... put in the regular windows CD while you wait
         
-    ### run from regular windows install CD in repair mode "command prompt"
+    run from regular windows install CD in repair mode "command prompt"
         > diskpart
         DISKPART> select disk 0
         DISKPART> select partition 1
@@ -123,7 +123,7 @@ This is based on http://burp.grke.net/txt/baremetal-windows7.txt
         
         ** When testing win8 final 64 bit, I forgot to do "bootrec /rebuildbcd" and ran repair instead, which seemed to work
         
-    ### for windows 7 and 8
+    for windows 7 and 8
         run the install CD's automatic repair 2 times, then reboot to your OS. Don't run it from the same boot as the "bootrec" stuff above or it won't properly detect windows to repair it; it will fail saying it can't fix the problem "Missing BootMGR".
     
         test install:
@@ -133,7 +133,7 @@ This is based on http://burp.grke.net/txt/baremetal-windows7.txt
             
         works well... not like windows 8
         
-    ### If something goes wrong 
+    If something goes wrong 
         (for when the OS does not work properly, but it boots)
         Try this backup plan which creates an incomplete but pretty good system (OS works, but some apps relying on the registry need reinstall).
         
