@@ -78,10 +78,6 @@ This is based on http://burp.grke.net/txt/baremetal-windows7.txt
     Here is an example client file.
         include = C:/
 
-        # test stuff
-        include = C:/backuptest
-        exclude_regex = "[A-Z]:/backuptest/testdir[a-z]xclude"
-
         # temp stuff
         exclude_regex = "[A-Z]:/Users/[^/]+/AppData/Local/Temp"
         exclude_regex = "[A-Z]:/Documents and Settings/[^/]+/Cookies"
@@ -95,10 +91,6 @@ This is based on http://burp.grke.net/txt/baremetal-windows7.txt
         exclude_regex = "[A-Z]:/swapfile.sys" # swap file?? (windows 8)
 
         # note that we are backing up C:/System Volume Information"
-
-        # These are always open and unable to be backed up
-        exclude_regex = "[A-Z]:/Documents and Settings/All Users/Application Data/Microsoft/Network/Downloader/qmgr[01].dat"
-
 
 ## restore
     boot the CD
