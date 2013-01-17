@@ -72,6 +72,34 @@ This is based on http://burp.grke.net/txt/baremetal-windows7.txt
     
     Remember this CD has the restore user password and private keys on it, so keep it secure.
         
+## backup
+    Obviously for a bare metal restore to work, you should include the whole operating system volume.
+
+    Here is an example client file.
+        include = C:/
+
+        # test stuff
+        include = C:/backuptest
+        exclude_regex = "[A-Z]:/backuptest/testdir[a-z]xclude"
+
+        # temp stuff
+        exclude_regex = "[A-Z]:/Users/[^/]+/AppData/Local/Temp"
+        exclude_regex = "[A-Z]:/Documents and Settings/[^/]+/Cookies"
+        exclude_regex = "[A-Z]:/Documents and Settings/[^/]+/Recent"
+        exclude_regex = "[A-Z]:/Documents and Settings/[^/]+/Local Settings/Temp"
+        exclude_regex = "[A-Z]:/iobw.tst" # iometer test file
+
+        # system stuff that is not important in a restored system
+        exclude_regex = "[A-Z]:/RECYCLER"
+        exclude_regex = "[A-Z]:/pagefile.sys" # swap file (windows xp, 7, 8)
+        exclude_regex = "[A-Z]:/swapfile.sys" # swap file?? (windows 8)
+
+        # note that we are backing up C:/System Volume Information"
+
+        # These are always open and unable to be backed up
+        exclude_regex = "[A-Z]:/Documents and Settings/All Users/Application Data/Microsoft/Network/Downloader/qmgr[01].dat"
+
+
 ## restore
     boot the CD
     
@@ -123,7 +151,7 @@ This is based on http://burp.grke.net/txt/baremetal-windows7.txt
             burp (includes scheduled task)
             .... (something that relies on the registry...)
             
-        works well... not like windows 8
+        I found this works well. It seemed like a perfect restore on windows 8 and 7. Only Windows 8 preview had issues. And also unlike the howto url above, there were no strange files in C:\
         
     If something goes wrong 
         (for when the OS does not work properly, but it boots)
