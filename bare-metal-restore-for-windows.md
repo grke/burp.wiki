@@ -97,15 +97,7 @@ This is based on http://burp.grke.net/txt/baremetal-windows7.txt
         
         run restore (the -f is optional; if it fails, try without)
         > bin\burp -a r -f -c burp.conf -C $name
-        
-            started 09:33
-            (there was a pause due to out of disk space... but that is fixed and the vm was resumed)
-            finished before 10:40:00
-            
-            testing win8f64
-            started 9:31:55
-            finished some time before 10:27 (burp said 10:09:17)
-
+            be patient... takes long
         > c:
         > cd \windows\system32
         > shutdown /r
@@ -147,5 +139,5 @@ This is based on http://burp.grke.net/txt/baremetal-windows7.txt
                 log in, and wait for the process to complete
             boot the BurpRestore disk again
             repeat the restore without using the "-f" option
-                this might be quicker... only restoring OS stuff (Windows, Program Files) without overwriting files
+                This might be quicker than a full restore. Ideally it would only restore OS stuff (Windows, Program Files) without overwriting other large files on your disk.
             reboot into OS
