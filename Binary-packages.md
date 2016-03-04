@@ -13,7 +13,7 @@ Content:
 * [VoidLinux ](#voidlinux)
 * [ArchLinux](#archlinux)
 * [AlpineLinux](#alpinelinux)
-* [Linux (alternate scheme)](#linux-alternate-scheme)
+* [Linux/Unix alternate scheme](##linuxunix-alternate-scheme)
 * [NetBSD](#netbsd)
 * [FreeBSD](#freebsd)
 * [OpenBSD](#openbsd)
@@ -73,31 +73,33 @@ In Official XBPS repository (http://repo.voidlinux.eu):
 
 ## ArchLinux
 
-_updated_: 
+_updated_: 2016-03
 
-XXX TODO
+* burp 1.4.40 available in the channel  "AUR"  
+    see https://aur.archlinux.org/packages/?O=0&SeB=nd&K=burp&outdated=&SB=n&SO=a&PP=50&do_Search=Go
 
 ## AlpineLinux
 
-_updated_: 
+_updated_: 2016-03
 
-XXX TODO
+ * burp 1.4.32 available in the channel "testing"  
+    see https://pkgs.alpinelinux.org/packages?name=burp%25&repo=all&arch=x86_64&maintainer=all
 
-## Linux (alternate scheme)
+## Linux/Unix alternate scheme
 
 _updated_: 2016-03
 
-Depending on your situation, you might use an alternate package management than the provided one.  
+Depending on your situation, you might use an alternate package system than the native one.  
 For instance:
 
-* NetBSD's pkgsrc framework by Joyent https://pkgsrc.joyent.com/  (alternate package format)  
-    1.4.40 provided
+* NetBSD's pkgsrc framework (http://pkgsrc.org/) and/or Joyent's one (https://pkgsrc.joyent.com/) (alternate package format)   
+    burp 1.4.40 available
 
 ## NetBSD
 
 _updated_: 2016-03
 
-burp 1.4.40 natively available since NetBSD 6.1
+burp 1.4.40 is available since NetBSD 6.1
 
 ## FreeBSD
 
@@ -105,11 +107,16 @@ _updated_: 2013-03
 
 burp 1.4.40 is available in the FreeBSD Ports collection.
 
+XXX for all FreeBSD versions ?
+
 ## OpenBSD
 
-_updated_: 
+_updated_: 2016-03
 
-XXX TODO 
+* burp is NOT available within OpenBSD package system as of 2016-03  
+    (checked list on mirror http://ftp.bytemine.net/pub/OpenBSD/5.8/packages/amd64/)
+
+* Consider using alternate package format like NetBSD's pkgsrc framework (http://pkgsrc.org/) and/or Joyent's one (https://pkgsrc.joyent.com/) (alternate package format)  
 
 ## Apple MacOS X
 
@@ -118,10 +125,10 @@ _updated_: 2016-03
 Not natively. Use one of the following binary package providers:
 
 * Homebrew (see http://brew.sh/)  
-    1.4.40 is available (see http://braumeister.org/formula/burp)
+    burp 1.4.40 is available (see http://braumeister.org/formula/burp)
 
 * NetBSD's pkgsrc framework by Joyent https://pkgsrc.joyent.com/  (alternate package format)  
-    1.4.40 provided
+    burp 1.4.40 available
 
 ## Sun-Oracle Solaris / SmartOS / Illuminos
 
@@ -130,7 +137,7 @@ _updated_: 2016-03
 Not natively. Use one of the following providers:
 
 * NetBSD's pkgsrc framework by Joyent https://pkgsrc.joyent.com/  (alternate package format)  
-    1.4.40 provided
+    burp 1.4.40 available
 
 
 ## Microsoft Windows 
