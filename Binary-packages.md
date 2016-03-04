@@ -13,7 +13,7 @@ Content:
 * [VoidLinux ](#voidlinux)
 * [ArchLinux](#archlinux)
 * [AlpineLinux](#alpinelinux)
-* [Linux/Unix alternate scheme](##linuxunix-alternate-scheme)
+* [Linux/Unix alternate scheme](#linuxunix-alternate-scheme)
 * [NetBSD](#netbsd)
 * [FreeBSD](#freebsd)
 * [OpenBSD](#openbsd)
