@@ -7,7 +7,7 @@ _Note for contributors_:
 Content:
 * [RHEL and CentOS](#rhel-and-centos)
 * [Fedora](#fedora)
-* [Debian](#febian)
+* [Debian](#debian)
 * [Ubuntu](#ubuntu)
 * [Suse / OpenSuse](#suse--opensuse)
 * [VoidLinux ](#voidlinux)
@@ -18,7 +18,7 @@ Content:
 * [FreeBSD](#freebsd)
 * [OpenBSD](#openbsd)
 * [Apple MacOS X](#apple-macos-x)
-* [Sun-Oracle Solaris / SmartOS / Illuminos](#sun---oracle-solaris--smartos--illuminos)
+* [Sun-Oracle Solaris / SmartOS / Illuminos](#sun-oracle-solaris--smartos--illuminos)
 * [Microsoft Windows ](#microsoft-windows)
 
 
