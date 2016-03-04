@@ -1,4 +1,5 @@
-This is a _Work In Progress_ **Community** list of channels that provide burp binary packages for various systems / distributions (instead of build and install it by hand)  
+Permanent _Work In Progress_ **Community** list of "channels" that provide burp in binary package format for various systems and distributions.  
+Alternate scheme: build and install burp by hand
 
 _Note for contributors_: 
 * please timestamp your contribution 
