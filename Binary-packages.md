@@ -1,6 +1,26 @@
 This is a _Work In Progress_ **Community** list of channels that provide burp binary packages for various systems / distributions (instead of build and install it by hand)  
 
-Note for contributors: please timestamp your contribution and provide source information
+_Note for contributors_: 
+* please timestamp your contribution 
+* provide source information
+
+Content:
+* [RHEL and CentOS](#rhel-and-centos)
+* [Fedora](#fedora)
+* [Debian](#febian)
+* [Ubuntu](#ubuntu)
+* [Suse / OpenSuse](#suse--opensuse)
+* [VoidLinux ](#voidlinux)
+* [ArchLinux](#archlinux)
+* [AlpineLinux](#alpinelinux)
+* [Linux (alternate scheme)](#linux-alternate-scheme)
+* [NetBSD](#netbsd)
+* [FreeBSD](#freebsd)
+* [OpenBSD](#openbsd)
+* [Apple MacOS X](#apple-macos-x)
+* [Sun-Oracle Solaris / SmartOS / Illuminos](#sun---oracle-solaris--smartos--illuminos)
+* [Microsoft Windows ](#microsoft-windows)
+
 
 ## RHEL and CentOS
 
@@ -23,7 +43,7 @@ burp is supposed to be provided within the distribution (Fedora 22+ ?), since EP
 
 XXX someone to confirm ?
 
-## Debian - TODO
+## Debian
 
 _updated_: 
 
@@ -37,7 +57,7 @@ _updated_: 2016-03
     2016-03: provide burp 1.4.40  
     info from this ML thread : https://sourceforge.net/p/burp/mailman/burp-users/thread/154421f0587e93ba5ce290497bcb909a.squirrel%40grke.net/#msg34903323  
 
-## Suse / OpenSuse - TODO
+## Suse / OpenSuse
 
 _updated_: 
 
@@ -51,9 +71,17 @@ In Official XBPS repository (http://repo.voidlinux.eu):
 * 2.0.34 burp**2**-client and burp**2**-server packages _should_ be available on 2016-04  
     (see PR https://github.com/voidlinux/void-packages/pull/3744)
 
-## ArchLinux - TODO
+## ArchLinux
 
-## AlpineLinux - TODO
+_updated_: 
+
+XXX TODO
+
+## AlpineLinux
+
+_updated_: 
+
+XXX TODO
 
 ## Linux (alternate scheme)
 
@@ -77,9 +105,11 @@ _updated_: 2013-03
 
 burp 1.4.40 is available in the FreeBSD Ports collection.
 
-## OpenBSD - TODO
+## OpenBSD
 
 _updated_: 
+
+XXX TODO 
 
 ## Apple MacOS X
 
