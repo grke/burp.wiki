@@ -33,13 +33,17 @@ _updated_: 2016-03
 burp is not available out-of-stock in Red Hat Entreprise Linux (and derivatives like CentOS) distributions.  
 Use one of these additional channels:
 
-* EPEL (Extra Packages for Enterprise Linux): for RHEL/CentOS 5 6 and 7  
-    about EPEL: see https://fedoraproject.org/wiki/EPEL  
-    Overall packaging status (Fedora and EPEL): https://apps.fedoraproject.org/packages/burp  
-    As of 2016-03-04:  
-    * provide 1.4.40 `burp-client` and `burp-server` packages,
-    * 2.0.34 burp**2**-client and burp**2**-server packages _should_ be available on 2016-04
+* RHEL/CentOS 6 and 7:
+    * EPEL (Extra Packages for Enterprise Linux):
+        about EPEL: see https://fedoraproject.org/wiki/EPEL  
+        Overall packaging status (Fedora and EPEL): https://apps.fedoraproject.org/packages/burp  
+        As of 2016-03-04:  
+        * provide 1.4.40 `burp-client` and `burp-server` packages,
+        * 2.0.34 burp**2**-client and burp**2**-server packages _should_ be available on 2016-04
 
+* RHEL/CentOS **5**:  
+    burp not available in EPEL  
+    (missing `uthash-devel` and `yajl-devel` required building packages)
 
 ## Fedora
 
