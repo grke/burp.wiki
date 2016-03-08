@@ -42,7 +42,7 @@ Use one of these additional channels:
         * 2.0.34 burp**2**-client and burp**2**-server packages _should_ be available on 2016-04
 
 * RHEL/CentOS **5**:  
-    burp not available in EPEL  
+    burp not available via EPEL  
     (missing `uthash-devel` and `yajl-devel` required building packages)
 
 ## Fedora
