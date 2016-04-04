@@ -25,7 +25,7 @@ Content:
 
 ## RHEL and CentOS
 
-_updated_: 2016-03
+_updated_: 2016-04
 
 burp is not provided in Red Hat Entreprise Linux distribution (and derivatives like CentOS).  
 Consider using one of these additional channels:
@@ -43,16 +43,16 @@ Consider using one of these additional channels:
     There is an opened request for this (since 2016-03): https://bugzilla.redhat.com/show_bug.cgi?id=1318967
     * burp 2.x will probably never be available for el5 since lack of `autoreconf` > 2.61 in distribution and EPEL for el5
 
-* (a personal) Fedora yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  
+* (a personal) Fedora/EPEL yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  
     This is a testing sandbox for providing burp packages to EPEL and Fedora.  
-    As of 2016-03, it provides:
+    As of 2016-04, it provides:
     * 1.4.40 `burp-client` and `burp-server` packages for el**5**,
-    * 2.0.34 burp**2**-client and burp**2**-server packages for Fedora (starting f22).
-    _provided as-is_, this might be a temporary solution if you can't wait for EPEL inclusion and can't afford building binary packages.
+    * 2.0.36 burp**2**-client and burp**2**-server packages for Fedora (starting f22).
+    _provided as-is_, this might be a temporary solution if you can't wait for EPEL inclusion or can't afford building binary packages yourself.
 
 ## Fedora
 
-_updated_: 2016-03
+_updated_: 2016-04
 
 burp 1.x is available in Fedora since Fedora 22.  
 See its overall packaging status page details (both Fedora and EPEL):  
@@ -63,10 +63,10 @@ As of 2016-03-28:
 * 2.0.34 burp**2**-client and burp**2**-server packages are not yet provided, waiting for their inclusion:  
     see https://bugzilla.redhat.com/show_bug.cgi?id=1318814
 
-Alternate solution: a (personal) Fedora yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  
+Alternate solution: a (personal) Fedora/EPEL yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  
 This is a testing sandbox for providing burp packages to EPEL and Fedora.  
-As of 2016-03, it provides a 2.0.34 burp**2**-client and burp**2**-server packages for el**6**, el**7** and Fedora  
- _provided as-is_, this might be a temporary solution if you can't wait for EPEL inclusion and can't afford building binary packages.
+As of 2016-04, it provides a 2.0.36 burp**2**-client and burp**2**-server packages for el**6**, el**7** and Fedora  
+ _provided as-is_, this might be a temporary solution if you can't wait for EPEL inclusion or can't afford building binary packages yourself.
 
 ## Debian
 
