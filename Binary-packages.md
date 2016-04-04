@@ -83,6 +83,10 @@ _updated_: 2016-04
     info from this ML thread : https://sourceforge.net/p/burp/mailman/burp-users/thread/154421f0587e93ba5ce290497bcb909a.squirrel%40grke.net/#msg34903323  
 * PPA https://launchpad.net/~vshn/+archive/ubuntu/backup
 
+*Burp2*
+
+* PPA https://launchpad.net/~vshn/+archive/ubuntu/backup
+
 ## Suse / OpenSuse
 
 _updated_: 
