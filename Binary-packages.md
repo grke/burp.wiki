@@ -98,7 +98,7 @@ _updated_: 2016-04
 The Official XBPS repository of this distribution (http://repo.voidlinux.eu) provides both:
 
 * 1.4.40 `burp-client` and `burp-server` packages,
-* 2.0.34 `burp2-client` and `burp2-server` packages (since 2016-04)
+* 2.0.36 `burp2-client` and `burp2-server` packages (since 2016-04)
 
 ## ArchLinux
 
