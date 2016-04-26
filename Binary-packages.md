@@ -70,14 +70,15 @@ As of 2016-04, it provides a 2.0.36 burp**2**-client and burp**2**-server packag
 
 ## Debian
 
-_updated_: 
+_updated_: 2016-04-26
 
-Same as Ubuntu ?  
+Repository for Debian/Ubuntu: https://ziirish.info/debian/README.txt 
 
 ## Ubuntu 
 
-_updated_: 2016-04
+_updated_: 2016-04-26
 
+* https://ziirish.info/debian/README.txt
 * PPA https://launchpad.net/~hugo-vanduijn/+archive/ubuntu/burp-latest  
     2016-03: provide burp 1.4.40  
     info from this ML thread : https://sourceforge.net/p/burp/mailman/burp-users/thread/154421f0587e93ba5ce290497bcb909a.squirrel%40grke.net/#msg34903323  
@@ -85,6 +86,7 @@ _updated_: 2016-04
 
 *Burp2*
 
+* https://ziirish.info/debian/README.txt
 * PPA https://launchpad.net/~vshn/+archive/ubuntu/backup
 
 ## Suse / OpenSuse
