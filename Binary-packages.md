@@ -25,7 +25,7 @@ Content:
 
 ## RHEL and CentOS
 
-_updated_: 2016-04
+_updated_: 2016-05
 
 burp is not provided in Red Hat Entreprise Linux distribution (and derivatives like CentOS).  
 Consider using one of these additional channels:
@@ -35,7 +35,7 @@ Consider using one of these additional channels:
     Overall packaging status (Fedora and EPEL): https://apps.fedoraproject.org/packages/burp  
     As of 2016-03-18:  
     * provide 1.4.40 `burp-client` and `burp-server` packages,
-    * 2.0.34 burp**2**-client and burp**2**-server packages are not yet provided, waiting for their inclusion:  
+    * 2.x burp**2**-client and burp**2**-server packages are not yet provided, waiting for their inclusion:  
         see https://bugzilla.redhat.com/show_bug.cgi?id=1318814
 
 * EPEL and RHEL/CentOS **5**:  
@@ -45,14 +45,14 @@ Consider using one of these additional channels:
 
 * (a personal) Fedora/EPEL yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  
     This is a testing sandbox for providing burp packages to EPEL and Fedora.  
-    As of 2016-04, it provides:
+    As of 2016-05, it provides:
     * 1.4.40 `burp-client` and `burp-server` packages for el**5**,
-    * 2.0.36 burp**2**-client and burp**2**-server packages for Fedora (starting f22).
+    * 2.0.38 burp**2**-client and burp**2**-server packages for Fedora (starting f22).
     _provided as-is_, this might be a temporary solution if you can't wait for EPEL inclusion or can't afford building binary packages yourself.
 
 ## Fedora
 
-_updated_: 2016-04
+_updated_: 2016-05
 
 burp 1.x is available in Fedora since Fedora 22.  
 See its overall packaging status page details (both Fedora and EPEL):  
@@ -60,25 +60,29 @@ https://apps.fedoraproject.org/packages/burp
 
 As of 2016-03-28:  
 * provide 1.4.40 `burp-client` and `burp-server` packages,
-* 2.0.34 burp**2**-client and burp**2**-server packages are not yet provided, waiting for their inclusion:  
+* 2.x burp**2**-client and burp**2**-server packages are not yet provided, waiting for their inclusion:  
     see https://bugzilla.redhat.com/show_bug.cgi?id=1318814
 
 Alternate solution: a (personal) Fedora/EPEL yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  
 This is a testing sandbox for providing burp packages to EPEL and Fedora.  
-As of 2016-04, it provides a 2.0.36 burp**2**-client and burp**2**-server packages for el**6**, el**7** and Fedora  
+As of 2016-05, it provides a 2.0.38 burp**2**-client and burp**2**-server packages for el**6**, el**7** and Fedora  
  _provided as-is_, this might be a temporary solution if you can't wait for EPEL inclusion or can't afford building binary packages yourself.
 
 ## Debian
 
-_updated_: 2016-04-26
+_updated_: 2016-05
 
-Repository for Debian/Ubuntu: https://ziirish.info/debian/README.txt 
+* The unofficial Repository for Debian/Ubuntu from the guy who develop burp-ui.  
+Provides both burp 1.x and 2.x (only 64bit packages) for Debian wheezy (7), jessie (8) and
+stretch (testing), and for Ubuntu trusty (14.04) and xenial (16.04)  
+See https://ziirish.info/debian/README.txt 
 
 ## Ubuntu 
 
 _updated_: 2016-04-26
 
-* https://ziirish.info/debian/README.txt
+burp 1.x:
+* https://ziirish.info/debian/README.txt, see section [Debian](#debian)
 * PPA https://launchpad.net/~hugo-vanduijn/+archive/ubuntu/burp-latest  
     2016-03: provide burp 1.4.40  
     info from this ML thread : https://sourceforge.net/p/burp/mailman/burp-users/thread/154421f0587e93ba5ce290497bcb909a.squirrel%40grke.net/#msg34903323  
@@ -95,19 +99,22 @@ _updated_:
 
 ## VoidLinux 
 
-_updated_: 2016-04
+_updated_: 2016-05
 
 The Official XBPS repository of this distribution (http://repo.voidlinux.eu) provides both:
 
 * 1.4.40 `burp-client` and `burp-server` packages,
-* 2.0.36 `burp2-client` and `burp2-server` packages (since 2016-04)
+* 2.0.38 `burp2-client` and `burp2-server` packages
 
 ## ArchLinux
 
 _updated_: 2016-03
 
-* burp 1.4.40 available in the channel  "AUR"  
-    see https://aur.archlinux.org/packages/?O=0&SeB=nd&K=burp&outdated=&SB=n&SO=a&PP=50&do_Search=Go
+* burp 1.4.40 available in the channel  "AUR":
+    see https://aur.archlinux.org/packages/burp-backup/
+
+* burp 2.0.36 available in channel "AUR": 
+    see https://aur.archlinux.org/packages/burp-backup-dev/
 
 ## AlpineLinux
 
