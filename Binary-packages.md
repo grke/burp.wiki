@@ -121,7 +121,7 @@ _updated_: 2016-03
 _updated_: 2016-03
 
  * burp 1.4.32 available in the channel "testing"  
-    see https://pkgs.alpinelinux.org/packages?name=burp%25&repo=all&arch=x86_64&maintainer=all
+    see https://pkgs.alpinelinux.org/packages?name=burp*&branch=&repo=&arch=x86_64&maintainer=
 
 ## Linux/Unix alternate scheme
 
