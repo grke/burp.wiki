@@ -1,4 +1,4 @@
-Lists "channels" that provide burp as binary package for various systems and distributions.  
+Lists "channels" that provide binary packages of burp for various systems and distributions.  
 This is a permanent _Work In Progress_ **Community** effort: it's provided _as-is_, please check by yourself too.
 
 Alternate scheme: build and install burp by hand
@@ -28,27 +28,23 @@ Content:
 _updated_: 2016-05
 
 burp is not provided in Red Hat Entreprise Linux distribution (and derivatives like CentOS).  
-Consider using one of these additional channels:
+However, some binary package channels provide it:
 
 * EPEL (Extra Packages for Enterprise Linux):  
     see https://fedoraproject.org/wiki/EPEL  
     Overall packaging status (Fedora and EPEL): https://apps.fedoraproject.org/packages/burp  
     As of 2016-03-18:  
-    * provide 1.4.40 `burp-client` and `burp-server` packages,
+    * provide 1.4.40 `burp-client` and `burp-server` packages for el6 and el7 (**not** el5)
     * 2.x burp**2**-client and burp**2**-server packages are not yet provided, waiting for their inclusion:  
-        see https://bugzilla.redhat.com/show_bug.cgi?id=1318814
+        see opened request here: https://bugzilla.redhat.com/show_bug.cgi?id=1318814
+    * there is an opened request to add burp 1.x in EPEL for el5:  
+        see opened request (since 2016-03): ttps://bugzilla.redhat.com/show_bug.cgi?id=1318967
 
-* EPEL and RHEL/CentOS **5**:  
-    * burp 1.x is not available via EPEL for el5.  
-    There is an opened request for this (since 2016-03): https://bugzilla.redhat.com/show_bug.cgi?id=1318967
-    * burp 2.x will probably never be available for el5 since lack of `autoreconf` > 2.61 in distribution and EPEL for el5
 
-* (a personal) Fedora/EPEL yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  
-    This is a testing sandbox for providing burp packages to EPEL and Fedora.  
+* An unofficial Fedora/EPEL/COPR yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  
     As of 2016-05, it provides:
-    * 1.4.40 `burp-client` and `burp-server` packages for el**5**,
-    * 2.0.38 burp**2**-client and burp**2**-server packages for Fedora (starting f22).
-    _provided as-is_, this might be a temporary solution if you can't wait for EPEL inclusion or can't afford building binary packages yourself.
+    * 1.4.40 `burp-client` and `burp-server` packages for el**5** (since missing in EPEL for el5),
+    * 2.0.38 burp**2**-client and burp**2**-server packages for el5, el6, el7 and Fedora (starting f22).
 
 ## Fedora
 
@@ -63,16 +59,14 @@ As of 2016-03-28:
 * 2.x burp**2**-client and burp**2**-server packages are not yet provided, waiting for their inclusion:  
     see https://bugzilla.redhat.com/show_bug.cgi?id=1318814
 
-Alternate solution: a (personal) Fedora/EPEL yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  
-This is a testing sandbox for providing burp packages to EPEL and Fedora.  
-As of 2016-05, it provides a 2.0.38 burp**2**-client and burp**2**-server packages for el**6**, el**7** and Fedora  
- _provided as-is_, this might be a temporary solution if you can't wait for EPEL inclusion or can't afford building binary packages yourself.
+Alternate solution: unofficial Fedora/EPEL/COPR yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  
+* As of 2016-05, it provides a 2.0.38 burp**2**-client and burp**2**-server packages for Fedora (starting f22)
 
 ## Debian
 
 _updated_: 2016-05
 
-* The unofficial Repository for Debian/Ubuntu from the guy who develop burp-ui.  
+* The unofficial Repository for Debian/Ubuntu by the guy who develops the burp-ui burp web frontend.  
 Provides both burp 1.x and 2.x (only 64bit packages) for Debian wheezy (7), jessie (8) and
 stretch (testing), and for Ubuntu trusty (14.04) and xenial (16.04)  
 See https://ziirish.info/debian/README.txt 
