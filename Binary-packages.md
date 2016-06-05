@@ -25,7 +25,7 @@ Content:
 
 ## RHEL and CentOS
 
-_updated_: 2016-05
+_updated_: 2016-06
 
 burp is not provided in Red Hat Entreprise Linux distribution (and derivatives like CentOS).  
 However, some binary package channels provide it:
@@ -42,13 +42,13 @@ However, some binary package channels provide it:
 
 
 * An unofficial Fedora/EPEL/COPR yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  
-    As of 2016-05, it provides:
+    As of 2016-06, it provides:
     * 1.4.40 `burp-client` and `burp-server` packages for el**5** (since missing in EPEL for el5),
-    * 2.0.38 burp**2**-client and burp**2**-server packages for el5, el6, el7 and Fedora (starting f22).
+    * 2.0.40 burp**2**-client and burp**2**-server packages for el5, el6, el7 and Fedora (starting f22).
 
 ## Fedora
 
-_updated_: 2016-05
+_updated_: 2016-06
 
 burp 1.x is available in Fedora since Fedora 22.  
 See its overall packaging status page details (both Fedora and EPEL):  
@@ -60,11 +60,11 @@ As of 2016-03-28:
     see https://bugzilla.redhat.com/show_bug.cgi?id=1318814
 
 Alternate solution: unofficial Fedora/EPEL/COPR yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  
-* As of 2016-05, it provides a 2.0.38 burp**2**-client and burp**2**-server packages for Fedora (starting f22)
+* As of 2016-06, it provides a 2.0.40 burp**2**-client and burp**2**-server packages for Fedora (starting f22)
 
 ## Debian
 
-_updated_: 2016-05
+_updated_: 2016-06
 
 * The unofficial Repository for Debian/Ubuntu by the guy who develops the burp-ui burp web frontend.  
 Provides both burp 1.x and 2.x (only 64bit packages) for Debian wheezy (7), jessie (8) and
