@@ -66,6 +66,8 @@ Alternate solution: unofficial Fedora/EPEL/COPR yum channel from yopito: https:/
 
 _updated_: 2016-06
 
+* Debian Unstable has Burp 1.4.40 (the latest stable release).  It will soon migrate to Debian 9 and Ubuntu 16.10.
+
 * The unofficial Repository for Debian/Ubuntu by the guy who develops the burp-ui burp web frontend.  
 Provides both burp 1.x and 2.x (only 64bit packages) for Debian wheezy (7), jessie (8) and
 stretch (testing), and for Ubuntu trusty (14.04) and xenial (16.04)  
