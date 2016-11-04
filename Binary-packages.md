@@ -25,9 +25,9 @@ Content:
 
 ## RHEL and CentOS
 
-_updated_: 2016-09
+_updated_: 2016-11
 
-burp is not provided in Red Hat Entreprise Linux distribution (and derivatives like CentOS).  
+burp is not supplid by Red Hat Entreprise Linux distribution (nor derivatives like CentOS).  
 However, alternate yum channels/repo provide it:
 
 * EPEL (Extra Packages for Enterprise Linux):  
@@ -42,13 +42,13 @@ However, alternate yum channels/repo provide it:
 
 
 * An unofficial Fedora/EPEL/COPR yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  
-    As of 2016-09, it provides:
+    As of 2016-11, it provides:
     * 1.4.40 `burp-client` and `burp-server` packages for el**5** (since missing in EPEL for el5),
-    * 2.0.46 burp**2**-client and burp**2**-server packages for el5, el6, el7 and Fedora (starting f22).
+    * 2.0.50 burp**2**-client and burp**2**-server packages for el5, el6, el7 and Fedora (starting f22).
 
 ## Fedora
 
-_updated_: 2016-09
+_updated_: 2016-11
 
 burp 1.x is available in Fedora since Fedora 22.  
 See its overall packaging status page details (both Fedora and EPEL):  
@@ -59,8 +59,12 @@ As of 2016-03-28:
 * 2.x burp**2**-client and burp**2**-server packages are not yet provided, waiting for their inclusion:  
     see https://bugzilla.redhat.com/show_bug.cgi?id=1318814
 
-Alternate solution: unofficial Fedora/EPEL/COPR yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  
-* As of 2016-09, it provides a 2.0.46 burp**2**-client and burp**2**-server packages for Fedora (starting f22)
+Alternate solution: unofficial Fedora/EPEL/COPR yum channel from yopito:  
+https://copr.fedorainfracloud.org/coprs/yopito/burp2/   
+
+As of 2016-11:
+* provides a 2.0.50 burp**2**-client and burp**2**-server packages for Fedora (starting f22)
+* burp 2.0.50 is **not** available for Fedora Rawhide since it uses openssl 1.1.0 ; see [issue #508](https://github.com/grke/burp/issues/508) for details
 
 ## Debian
 
@@ -95,12 +99,12 @@ _updated_:
 
 ## VoidLinux 
 
-_updated_: 2016-09
+_updated_: 2016-11
 
 The Official XBPS repository of this distribution (http://repo.voidlinux.eu) provides both:
 
 * 1.4.40 `burp-client` and `burp-server` packages,
-* 2.0.46 `burp2-client` and `burp2-server` packages
+* 2.0.50 `burp2-client` and `burp2-server` packages
 
 ## ArchLinux
 
