@@ -65,7 +65,7 @@ generating request burp-ui
 
 By mistake, in some cases people confuses the usage of ssl files and if for some reason some of these files are the same for client and server running on the same system, server or client could overwrite some of these files.
 
-Is better to have different files for ssl files on burp-server.conf:
+Is better to have different files for ssl files on **burp-server.conf** (good file):
 
         # SSL certificate authority - different file on both server and client
         ssl_cert_ca = /etc/burp/ssl_cert_ca.pem
@@ -76,7 +76,7 @@ Is better to have different files for ssl files on burp-server.conf:
         # Server SSL key
         ssl_key = /etc/burp/ssl_cert-server.key
 
-On client, ej: burp.conf 
+On client, ej: **burp.conf** (good file) 
 
         name = burp-ui
         # SSL certificate authority - diferent file on both server and client
