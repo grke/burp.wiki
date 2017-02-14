@@ -49,3 +49,13 @@ https://github.com/CoffeeITWorks/ansible_burp_reports
 It install and configures scheduled tasks for https://github.com/pablodav/burp_server_reports 
 
 It configures the scheduled tasks to which burpui server target. 
+
+Author
+======
+
+Pablo Estigarribia (@pablodav)
+
+Collaborators
+=============
+
+--- add your name here after updating this wiki ---
