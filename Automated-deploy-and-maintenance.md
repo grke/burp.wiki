@@ -28,7 +28,8 @@ Features:
 * burp_server_custom_lines var (to manage your own lines in burp-server.conf)
 * Good defaults profiles with option to have your own profiles only copying profiles_templates var
 * Remove a client from a list burp_remove_clients
-* Ability to setup new port per operation
+* Ability to setup new port per operation (since burp 2.1.10)
+* add notify failure by email 
 
 ### ansible_burpui_server
 
