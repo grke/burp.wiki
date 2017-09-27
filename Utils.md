@@ -2,7 +2,7 @@ Utilities for burp-server
 
 This page tries to collect some scripts/utilities that the community is providing for burp, but not mentioned on burp page or any other burp-wiki.
 
-Burp-scritps
+Burp-scripts
 ============
 
 Collections of scripts to perform tasks such as remove client and revoke certificate, and addclient Checks the logfile and automatically creates a config file for a new client and therefore allowing it to backup without further admin interaction 
