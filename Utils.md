@@ -29,3 +29,10 @@ burp_reports
 helpful reports for burp backup and restore
 
 https://github.com/pablodav/burp_server_reports
+
+burpfs
+======
+
+Exposes the burp backup storage as a Filesystem in USErspace (FUSE)
+
+https://github.com/ZungBang/burpfs
