@@ -1,5 +1,7 @@
 Utilities for burp-server
 
+This page tries to collect some scripts/utilities that the community is providing for burp, but not mentioned on burp page or any other burp-wiki.
+
 Burp-scritps
 ============
 
