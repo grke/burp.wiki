@@ -20,6 +20,8 @@ Task scheduler executes burp job even when running
 
 This causes some strange behaviours on burp client, like it breaking, hanging, or just not doing anything without any apparent reason. 
 
+Affects Windows Vista, 7, 2008, 2008R2.
+
 **Error Value: 2147750687**
 
 Solution 1:
