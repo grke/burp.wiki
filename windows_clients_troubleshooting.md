@@ -26,7 +26,7 @@ Solution 1:
 
 https://support.microsoft.com/en-us/help/2461249/the-task-scheduler-service-runs-the-same-job-two-times-in-windows-serv
 
-download the patcher from "Hotfix Download Available" link on top of the page. 
+download the patch from "Hotfix Download Available" link on top of the page. 
 
 
 
