@@ -116,3 +116,10 @@ More details are explained at:
 
 https://github.com/grke/burp/issues/519#issuecomment-266063355
 
+Troubleshooting Windows clients
+===============================
+
+Windows has some specific components like VSS and the task scheduler was acknowledged to have its own problems, so we will dedicate a new wiki page for their own problems: 
+
+[Windows clients Troubleshooting](windows_clients_troubleshooting)
+
