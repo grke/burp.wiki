@@ -30,6 +30,6 @@ https://support.microsoft.com/en-us/help/2461249/the-task-scheduler-service-runs
 
 download the patch from "Hotfix Download Available" link on top of the page. 
 
-
-
-
+# Interaction with anti-virus programs
+## Dr.Web
+If burp client hangs during backup (just stops doing anything until server drops connection because of inactivity), you may need to add full path to burp executable (e.g. `C:\Program Files\Burp\bin\burp.exe`) to the exception list of **SpIDer Gate**.
