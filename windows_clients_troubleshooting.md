@@ -1,0 +1,33 @@
+This page is dedicated to windows clients specific troubleshooting. 
+
+Task scheduler
+=============
+
+**SYSTEM** account rights to logon as batch jobs. 
+
+If for some reason windows doesn't allow SYSTEM to run **burp.exe** as job in task scheduler, check the following: 
+
+Open gpedit.msc :
+
+     Windows Settings/Security Settings/Local Policies/User Rights Assignment/Logon As Batch Job 
+
+You can add **SYSTEM** account on local computer. 
+
+Or you can also add **SYSTEM** account to Backup operators group (should have same effect). 
+
+Task scheduler executes burp job even when running
+--------------------------------------------------
+
+This causes some strange behaviours on burp client, like it breaking, hanging, or just not doing anything without any apparent reason. 
+
+**Error Value: 2147750687**
+
+Solution 1:
+
+https://support.microsoft.com/en-us/help/2461249/the-task-scheduler-service-runs-the-same-job-two-times-in-windows-serv
+
+download the patcher from "Hotfix Download Available" link on top of the page. 
+
+
+
+
