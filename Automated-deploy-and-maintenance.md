@@ -33,14 +33,14 @@ Features:
 
 ### ansible_burpui_server
 
-https://galaxy.ansible.com/CoffeeITWorks/burpui_server/
+https://galaxy.ansible.com/CoffeeITWorks/burpui_server/  
 https://github.com/CoffeeITWorks/ansible_burpui_server
 
 It allows to configure all features of burpui, also standalone and multi-agent mode. 
 
 ### ansible_burp2_client
 
-https://galaxy.ansible.com/CoffeeITWorks/burp2_client/
+https://galaxy.ansible.com/CoffeeITWorks/burp2_client/  
 https://github.com/CoffeeITWorks/ansible_burp2_client
 
 It allows to install and configure all settings of a burp2_client. 
@@ -50,7 +50,7 @@ It also compiles from source, so you can choose which version of burp2 install, 
 
 ### ansible_burp_reports
 
-https://galaxy.ansible.com/CoffeeITWorks/burp_reports/
+https://galaxy.ansible.com/CoffeeITWorks/burp_reports/  
 https://github.com/CoffeeITWorks/ansible_burp_reports
 
 It install and configures scheduled tasks for https://github.com/pablodav/burp_server_reports 
