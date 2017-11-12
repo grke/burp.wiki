@@ -1,0 +1,67 @@
+This page is dedicated to explain some of the burp configurations and system configurations that could be recommended to use in normal and large setups.
+
+Filesystem
+==========
+
+Short description
+-----------------
+
+On Linux, it is recommended to use *ext4* in your storage directory and ofcourse a separated filesystem for your backup directory.
+
+Use `noatime` in your mount options in *fstab*
+
+Longer story
+----------
+
+*burp* with protocol 1 uses thousands of small (4k) files when working with `librsync=1` in burp config. For this reason using other filesystems like `xfs` or `btrfs` could have slower performance in `phase4` of burp backup and restore. 
+
+Also it is very recommended to create your filesystem in a dedicated filesystem for burp backups, and mount it on same place of you `directory=[path]`. 
+
+It is recommended to use lvm, it will not have negative effect over performance and will allow you to dynamically modify the burp storage. 
+
+It is recommended to use `directory=[path]` to another storage in clientconfdir client setup (per client) when you have very large clients, so you can allocate some secondary storage directory for some special clients. 
+
+NAS Usage
+=========
+
+If you are planning to use a NAS or any network filesystem, these are our recommendations:
+
+
+* Don't use SMB or NFS share, those are too slow to provide good
+performance in reading and writing many small files (at least if you use
+librsync=1 it will read and write a lot).
+* Use ISCSI on NAS
+* Format iscsi disk as ext4 (very recommended to create it over lvm so you
+can easily migrate/extend, and use more than one NAS to extend just adding
+more disks to lvm!)
+* use these options in fstab, example:
+    /dev/vg_storage/lv-storage  /storage  ext4   defaults,nobarrier,noatime,_netdev 0   2
+(change /storage to your own directory path)
+* use `manual_delete=[path]` - See section in burp settings below.
+
+Burp settings
+=============
+
+These are some of the burp settings you can use to improve the performance.
+
+`librsync=1` - It will send small files over network, improving speed when sending files, and uses less disk on each version, so it is recommended to have it enabled, but there is also some more things to know about it: It will slowdown performance in `phase4` so it is very recommended to have small amount of children processes `max_children=2` when enabling *librsync*.
+
+`manual_delete=[path]` - and set cron task to clean this path once a day at least. It will improve a lot `phase4` when using `librsync` and when having slow disks, because will not delete old backup in this phase, instead it will move files to path -- IMPORTANT: To have the improvement, this path should be on same filesystem as `directory` path. The cron task is automatically set when using ansible_burp2_server role, see: https://github.com/grke/burp/wiki/Automated-deploy-and-maintenance. 
+
+`hardlinked_archive=0` - In teory it should improve the speed if set to 1, but in practice it doesn't help too much if you are using librsync=1, read more details in http://burp.grke.org/docs/manpage.html. 
+
+`max_children=2` - Or 1 could be even better, do not backup too many clients at same time, it will always improve performance in many ways: RAM usage will be better use for disk cache when less processes are running for backups, disk IO will be better allocated, phase4 will take less time to finish when having less children running in phase4 at same time, network is better handled, and when using NAS it is highly recommended to have this set to 2 or less.
+
+`protocol=1` - Use always protocol 1, it is the stable protocol at the moment.
+
+Hardware resources
+==================
+
+Have at least 2 CPU cores.
+Have at lease 4 Gb of RAM in server (burp itself uses only few Mb, something between 20 and 50Mb depending on max_children settings, but for disk CACHE when using librsync=1 is recommended to have more RAM because burp will read and write thousand of small files, and if you are using NAS it is recommended to have more either to allocate more in cache and speed up more phase4).
+
+
+Collaborators
+=============
+
+Pablo Estigarribia - pablodav at gmail
