@@ -44,21 +44,21 @@ Burp settings
 
 These are some of the burp settings you can use to improve the performance.
 
-`librsync=1` - It will send small files over network, improving speed when sending files, and uses less disk on each version, so it is recommended to have it enabled, but there is also some more things to know about it: It will slowdown performance in `phase4` so it is very recommended to have small amount of children processes `max_children=2` when enabling *librsync*.
+* `librsync=1` - It will send small files over network, improving speed when sending files, and uses less disk on each version, so it is recommended to have it enabled, but there is also some more things to know about it: It will slowdown performance in `phase4` so it is very recommended to have small amount of children processes `max_children=2` when enabling *librsync*.
 
-`manual_delete=[path]` - and set cron task to clean this path once a day at least. It will improve a lot `phase4` when using `librsync` and when having slow disks, because will not delete old backup in this phase, instead it will move files to path -- IMPORTANT: To have the improvement, this path should be on same filesystem as `directory` path. The cron task is automatically set when using ansible_burp2_server role, see: https://github.com/grke/burp/wiki/Automated-deploy-and-maintenance. 
+* `manual_delete=[path]` - and set cron task to clean this path once a day at least. It will improve a lot `phase4` when using `librsync` and when having slow disks, because will not delete old backup in this phase, instead it will move files to path -- IMPORTANT: To have the improvement, this path should be on same filesystem as `directory` path. The cron task is automatically set when using ansible_burp2_server role, see: https://github.com/grke/burp/wiki/Automated-deploy-and-maintenance. 
 
-`hardlinked_archive=0` - In teory it should improve the speed if set to 1, but in practice it doesn't help too much if you are using librsync=1, read more details in http://burp.grke.org/docs/manpage.html. 
+* `hardlinked_archive=0` - In teory it should improve the speed if set to 1, but in practice it doesn't help too much if you are using librsync=1, read more details in http://burp.grke.org/docs/manpage.html. 
 
-`max_children=2` - Or 1 could be even better, do not backup too many clients at same time, it will always improve performance in many ways: RAM usage will be better use for disk cache when less processes are running for backups, disk IO will be better allocated, phase4 will take less time to finish when having less children running in phase4 at same time, network is better handled, and when using NAS it is highly recommended to have this set to 2 or less.
+* `max_children=2` - Or 1 could be even better, do not backup too many clients at same time, it will always improve performance in many ways: RAM usage will be better use for disk cache when less processes are running for backups, disk IO will be better allocated, phase4 will take less time to finish when having less children running in phase4 at same time, network is better handled, and when using NAS it is highly recommended to have this set to 2 or less.
 
-`protocol=1` - Use always protocol 1, it is the stable protocol at the moment.
+* `protocol=1` - Use always protocol 1, it is the stable protocol at the moment.
 
 Hardware resources
 ==================
 
-Have at least 2 CPU cores.
-Have at lease 4 Gb of RAM in server (burp itself uses only few Mb, something between 20 and 50Mb depending on max_children settings, but for disk CACHE when using librsync=1 is recommended to have more RAM because burp will read and write thousand of small files, and if you are using NAS it is recommended to have more either to allocate more in cache and speed up more phase4).
+* Have at least 2 CPU cores.
+* Have at lease 4 Gb of RAM in server (burp itself uses only few Mb, something between 20 and 50Mb depending on max_children settings, but for disk CACHE when using librsync=1 is recommended to have more RAM because burp will read and write thousand of small files, and if you are using NAS it is recommended to have more either to allocate more in cache and speed up more phase4).
 
 
 Collaborators
