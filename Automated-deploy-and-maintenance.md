@@ -36,7 +36,9 @@ Features:
 https://galaxy.ansible.com/CoffeeITWorks/burpui_server/  
 https://github.com/CoffeeITWorks/ansible_burpui_server
 
-It allows to configure all features of burpui, also standalone and multi-agent mode. 
+It allows to configure all features of burpui, also standalone and multi-agent mode.
+Support python2 and 3, Debian, Ubuntu, Centos7.
+Tests if burpui is working after setup.
 
 ### ansible_burp2_client
 
