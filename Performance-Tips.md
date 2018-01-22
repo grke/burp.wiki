@@ -65,6 +65,8 @@ Additional notes
 
 Some of these tips was discussed during the implementation of https://github.com/CoffeeITWorks/ansible_burp2_server/issues/15 
 
+Use Stripped volumes on LVM2, so you can benefit on increased performance: see https://sysadmincasts.com/episodes/27-lvm-linear-vs-striped-logical-volumes
+
 Collaborators
 =============
 
