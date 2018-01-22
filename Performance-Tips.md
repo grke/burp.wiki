@@ -38,6 +38,7 @@ more disks to lvm!)
     /dev/vg_storage/lv-storage  /storage  ext4   defaults,nobarrier,noatime,_netdev 0   2
 (change /storage to your own directory path)
 * use `manual_delete=[path]` - See section in burp settings below.
+* When connecting more than 1 NAS with iscsi, use stripped volumes to enhance the performance using them in parallel for I/O operations.
 
 Burp settings
 =============
