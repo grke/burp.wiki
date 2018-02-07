@@ -116,8 +116,7 @@ More details are explained at:
 
 https://github.com/grke/burp/issues/519#issuecomment-266063355
 
-4) Clients certs not valid after reinstall client
-=================================================
+## 4) Clients certs not valid after reinstall client
 
 When you reinstall a client, the server certs of previous signing are still on burp server, but new installation has no certs, so server doesn't validate the certs.
 
