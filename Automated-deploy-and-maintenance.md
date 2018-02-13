@@ -50,6 +50,8 @@ It's intended to use clientconfdir from server with incexc/profile_lnxsrv or any
 
 It also compiles from source, so you can choose which version of burp2 install, and not need to wait for any repository. 
 
+Supports Linux and FreeBSD, with tests for both platforms with molecule v2.
+
 ### ansible_burp_reports
 
 https://galaxy.ansible.com/CoffeeITWorks/burp_reports/  
