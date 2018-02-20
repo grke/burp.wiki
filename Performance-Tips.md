@@ -35,7 +35,7 @@ librsync=1 it will read and write a lot).
 can easily migrate/extend, and use more than one NAS to extend just adding
 more disks to lvm!)
 * use these options in fstab, example:
-    /dev/vg_storage/lv-storage  /storage  ext4   defaults,nobarrier,noatime,_netdev 0   2
+    /dev/vg_storage/lv-storage  /storage  ext4   defaults,noatime,_netdev 0   2
 (change /storage to your own directory path)
 * use `manual_delete=[path]` - See section in burp settings below.
 * When connecting more than 1 NAS with iscsi, use stripped volumes to enhance the performance using them in parallel for I/O operations.
