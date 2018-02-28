@@ -139,12 +139,9 @@ XXX for all FreeBSD versions ?
 
 ## OpenBSD
 
-_updated_: 2016-03
+_updated_: 2018-02-28
 
-* burp is NOT available within OpenBSD package system as of 2016-03  
-    (checked list on mirror http://ftp.bytemine.net/pub/OpenBSD/5.8/packages/amd64/)
-
-* Consider using alternate package format like NetBSD's pkgsrc framework (http://pkgsrc.org/) and/or Joyent's one (https://pkgsrc.joyent.com/) (alternate package format)  
+burp 2.0.54 is available in OpenBSD ports - [`sysutils/burp`](https://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/sysutils/burp/).
 
 ## Apple MacOS X
 
