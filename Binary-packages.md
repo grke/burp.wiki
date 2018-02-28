@@ -85,7 +85,9 @@ burp 1.x:
 
 ## Suse / OpenSuse
 
-_updated_: 
+_updated_: 2018-02-28
+
+`burp` is not yet part of main packages repositories but you can search [software.opensuse.org](https://software.opensuse.org/package/burp?search_term=burp) which reveals packages for 1.4.40 version in `Archiving:Backup` repository and 2.0.54 version package built by an openSUSE Tumbleweed user.
 
 ## VoidLinux 
 
