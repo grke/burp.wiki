@@ -168,7 +168,7 @@ cmd /C F:\Windows\System32\bcdboot.exe F:\Windows /s F: /f ALL /v
 ### Reboot ###
 
 ```
-wpeutil reboot - reboot
+wpeutil reboot
 ```        
 ### Post-restore testing ###
 
