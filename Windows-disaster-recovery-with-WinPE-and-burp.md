@@ -1,4 +1,4 @@
-# Bare Metal Restore, for Windows
+# Windows disaster recovery with WinPE and burp
 
 ## Authors
 
