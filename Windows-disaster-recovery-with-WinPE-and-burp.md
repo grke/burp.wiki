@@ -141,7 +141,7 @@ DISKPART> select disk 0
 DISKPART> clean
 DISKPART> create partition primary size=500
 DISKPART> create partition primary
-DISKPART> select partition 1       
+DISKPART> select partition 2       
 DISKPART> active
 DISKPART> assign letter=F
 DISKPART> format fs=ntfs quick
