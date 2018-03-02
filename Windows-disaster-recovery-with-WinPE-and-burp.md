@@ -117,13 +117,6 @@ cd "C:\WinPE_amd64\mount\Burp"
 oscdimg -n -betfsboot.com media %HOMEPATH%\winpe_amd64.iso
 ```
 
-* Booting WinPE for disaster recovery
-  * Partitioning, making volumes
-  * Restoring files with onto just created filesystem
-  * Repairing MBR and boot loader
-  * reboot
-
-
 ## Booting WinPE media for disaster recovery ##
 
 ### Partitioning, making volumes
