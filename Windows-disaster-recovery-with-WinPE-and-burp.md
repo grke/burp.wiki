@@ -169,7 +169,7 @@ tbd
 
 ### Validated on ###
 
-* Windows 2016 R2, burp 2.1.28 (client), 2.0.54 (server) - 2018-03-01, jirib@
+* Windows 2016, burp 2.1.28 (client), 2.0.54 (server) - 2018-03-01, jirib@
 
 ### Other tips ###
 
