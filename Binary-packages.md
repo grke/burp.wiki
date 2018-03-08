@@ -141,9 +141,9 @@ XXX for all FreeBSD versions ?
 
 ## OpenBSD
 
-_updated_: 2018-02-28
+_updated_: 2018-03-08
 
-burp 2.0.54 is available in OpenBSD ports - [`sysutils/burp`](https://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/sysutils/burp/).
+There is 2.0 and 2.1 burp version in available in OpenBSD ports - [`sysutils/burp`](https://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/sysutils/burp/). Direct upgrade from 2.0 to 2.1 is not supported as both version are burp port "branches". To migrate from 2.0.x to 2.1.x, one has to `pkg_delete` old burp and install new one.
 
 ## Apple MacOS X
 
