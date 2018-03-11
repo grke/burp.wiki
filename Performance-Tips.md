@@ -61,6 +61,25 @@ Hardware resources
 * Have at least 2 CPU cores. (1 per children)
 * Have at lease 4 Gb of RAM in server (burp itself uses only few Mb, something between 20 and 50Mb depending on max_children settings, but for disk CACHE when using librsync=1 is recommended to have more RAM because burp will read and write thousand of small files, and if you are using NAS it is recommended to have more either to allocate more in cache and speed up more phase4).
 
+Optional compile time improvements
+==================================
+
+When compiling burp, you can optimize it for your actual processor architecture, and add a certain degree of parallelism that will give a little performance improvement (expect 5%).
+Add the following CFLAGS to your configure statement
+
+```CFLAGS="-O2 -march=native -mtune=native -mfpmath=sse -floop-parallelize-all -ftree-parallelize-loops=4" ./configure```
+
+Be aware that using -march and -mtune will make your compiled burp work only with the actual processor you compiled with. Omit those parameters if you want to compile for other cpus.
+
+Using burp on a virtual machine
+===============================
+
+When running burp on a virtual machine, you may disable ethernet offloading to improve network performance, since the actual offloading will be handled by the cpu anyway.
+
+On RHEL / CentOS, you may use the following:
+
+```ethtool --offload eth1 tso off gso off rx off tx off sg off gro off```
+
 Additional notes
 ================
 
