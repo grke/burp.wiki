@@ -3,6 +3,12 @@ Automated deploy with ansible
 
 There is a feature complete set of roles created for ansible to manage burp, on the readmes of these you will get some help and also more help from [generic-help](https://github.com/CoffeeITWorks/ansible-generic-help#getting-started)
 
+I have prepared a way to automatically deploy burp/burpui/burp_reports/burp_clients, with the intention to have a play button and magically get it working with all defaults just working and with automated tests so I'm sure it is working on every release:
+
+The intention of it is to make easier the deployments / maintenance / upgrades of burpui.
+
+On every release of each project I review all settings and try to ensure the deploy will work for upgrades, etc.
+
 Here is the list of roles done for burp:
 
 ### ansible_burp2_server
