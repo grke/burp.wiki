@@ -2,6 +2,16 @@ Utilities for burp-server
 
 This page tries to collect some scripts/utilities that the community is providing for burp, but not mentioned on burp page or any other burp-wiki.
 
+Backup tool script
+==================
+
+backup_tool_script is a script to check backup sanity.
+
+backup_tool_script can verify a given number of backups for each client. It can run verify operations in parallel, 
+ interleaving different clients in order to prevent performance bottlenecks on backend storage, with some others useful features.
+
+https://burp.grke.org/docs/backup_tool_script.html
+
 Burp-scripts
 ============
 
