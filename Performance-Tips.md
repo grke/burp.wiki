@@ -38,7 +38,7 @@ more disks to lvm!)
     /dev/vg_storage/lv-storage  /storage  ext4   defaults,noatime,_netdev 0   2
 (change /storage to your own directory path)
 * use `manual_delete=[path]` - See section in burp settings below.
-* When connecting more than 1 NAS with iscsi, use stripped volumes to enhance the performance using them in parallel for I/O operations.
+* When connecting more than 1 NAS with iscsi, use striped volumes to enhance the performance using them in parallel for I/O operations.
 
 Burp settings
 =============
@@ -85,7 +85,7 @@ Additional notes
 
 Some of these tips was discussed during the implementation of https://github.com/CoffeeITWorks/ansible_burp2_server/issues/15 
 
-Use Stripped volumes on LVM2, so you can benefit on increased performance: see https://sysadmincasts.com/episodes/27-lvm-linear-vs-striped-logical-volumes
+Use Striped volumes on LVM2, so you can benefit on increased performance: see https://sysadmincasts.com/episodes/27-lvm-linear-vs-striped-logical-volumes
 
 Collaborators
 =============
