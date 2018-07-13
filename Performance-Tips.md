@@ -1,17 +1,22 @@
 This page is dedicated to explain some of the burp configurations and system configurations that could be recommended to use in normal and large setups.
 
+Compression
+===========
+
+By default burp compresses a lot of files with zlib with compression factor '9'. Tunning `exclude_comp` and/or `compression` level can bring performance increase.
+
 Filesystem
 ==========
 
 Short description
 -----------------
 
-On Linux, it is recommended to use *ext4* in your storage directory and ofcourse a separated filesystem for your backup directory.
+On Linux, it is recommended to use *ext4* in your storage directory and of course a separated filesystem for your backup directory.
 
 Use `noatime` in your mount options in *fstab*
 
 Longer story
-----------
+------------
 
 *burp* with protocol 1 uses thousands of small (4k) files when working with `librsync=1` in burp config. For this reason using other filesystems like `xfs` or `btrfs` could have slower performance in `phase4` of burp backup and restore. 
 
@@ -21,24 +26,19 @@ It is recommended to use lvm, it will not have negative effect over performance 
 
 It is recommended to use `directory=[path]` to another storage in clientconfdir client setup (per client) when you have very large clients, so you can allocate some secondary storage directory for some special clients. 
 
-NAS Usage
-=========
+NAS/SAN Usage
+=============
 
-If you are planning to use a NAS or any network filesystem, these are our recommendations:
+If you are planning to use a NAS or any network filesystem, our recommendations is to **not** use CIFS or NFS share, those are too slow to provide good performance in reading and writing many small files (at least if you use `librsync=1` it will read and write a lot).
 
+Our recommendations are:
 
-* Don't use SMB or NFS share, those are too slow to provide good
-performance in reading and writing many small files (at least if you use
-librsync=1 it will read and write a lot).
-* Use ISCSI on NAS
-* Format iscsi disk as ext4 (very recommended to create it over lvm so you
-can easily migrate/extend, and use more than one NAS to extend just adding
-more disks to lvm!)
-* use these options in fstab, example:
-    /dev/vg_storage/lv-storage  /storage  ext4   defaults,noatime,_netdev 0   2
-(change /storage to your own directory path)
+* Use iSCSI on a storage box, bonding/link aggreggation and multipath is recommended
+* Format disk provided via iSCSI as ext4 (LVM is recommended!)
+* Mount the disk provided via iSCSI with `noatime` mount option, change `/etc/fstab` accordingly
 * use `manual_delete=[path]` - See section in burp settings below.
-* When connecting more than 1 NAS with iscsi, use striped volumes to enhance the performance using them in parallel for I/O operations.
+* When connecting more than 1 NAS with iSCSI, use striped volumes to enhance the performance using them in parallel for I/O operations.
+
 
 Burp settings
 =============
@@ -54,6 +54,10 @@ These are some of the burp settings you can use to improve the performance.
 * `max_children=2` - Or 1 could be even better, do not backup too many clients at same time, it will always improve performance in many ways: RAM usage will be better use for disk cache when less processes are running for backups, disk IO will be better allocated, phase4 will take less time to finish when having less children running in phase4 at same time, network is better handled, and when using NAS it is highly recommended to have this set to 2 or less.
 
 * `protocol=1` - Use always protocol 1, it is the stable protocol at the moment.
+
+* `compression=<value>` - Test various compression factors
+
+* `exclude_comp` = <extension> - Add file extensions which should not be compressed
 
 Hardware resources
 ==================
@@ -78,7 +82,9 @@ When running burp on a virtual machine, you may disable ethernet offloading to i
 
 On RHEL / CentOS, you may use the following:
 
-```ethtool --offload eth1 tso off gso off rx off tx off sg off gro off```
+```
+ethtool --offload eth1 tso off gso off rx off tx off sg off gro off
+```
 
 Additional notes
 ================
