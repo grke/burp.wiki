@@ -35,7 +35,7 @@ Our recommendations are:
 
 * Use iSCSI on a storage box, bonding/link aggreggation and multipath is recommended
 * Format disk provided via iSCSI as ext4 (LVM is recommended!)
-* Mount the disk provided via iSCSI with `noatime` mount option, change `/etc/fstab` accordingly
+* Mount the filesystem on the disk provided via iSCSI with `noatime` mount option, change `/etc/fstab` accordingly
 * use `manual_delete=[path]` - See section in burp settings below.
 * When connecting more than 1 NAS with iSCSI, use striped volumes to enhance the performance using them in parallel for I/O operations.
 
