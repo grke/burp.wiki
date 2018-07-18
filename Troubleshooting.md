@@ -120,11 +120,13 @@ https://github.com/grke/burp/issues/519#issuecomment-266063355
 
 When you reinstall a client, the server certs of previous signing are still on burp server, but new installation has no certs, so server doesn't validate the certs.
 
-Clean the old client certs on burp server:
+One solution is to clean the old client certs on burp server:
 
 ```shell
 sudo rm /etc/burp/CA/clientname.c*
 ```
+
+Another solution is to get old client certs from backup, see [Recreation of burp client...](https://github.com/grke/burp/wiki/UNIX-burp-client-tips#recreation-of-burp-client-configuration-so-you-can-access-its-backup-data)
 
 Troubleshooting Windows clients
 ===============================
