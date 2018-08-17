@@ -55,7 +55,7 @@ These are some of the burp settings you can use to improve the performance.
 
 * `protocol=1` - Use always protocol 1, it is the stable protocol at the moment.
 
-* `compression=<value>` - Test various compression factors
+* `compression=5` - Use 5 or less for less CPU usage or test various compression factors to have less disk usage.
 
 * `exclude_comp` = <extension> - Add file extensions which should not be compressed
 
