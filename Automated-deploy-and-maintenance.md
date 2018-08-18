@@ -36,6 +36,9 @@ Features:
 * Remove a client from a list burp_remove_clients
 * Ability to setup new port per operation (since burp 2.1.10)
 * add notify failure by email 
+* add backup_script_tool from @deajan
+* better performance improvement for compiling time and option to change variable with configuration line
+
 
 ### ansible_burpui_server
 
