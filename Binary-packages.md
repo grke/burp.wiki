@@ -57,6 +57,9 @@ However, alternate yum channels/repo provide it:
     * 2.1.28 burp**2**-client and burp**2**-server packages for el6, el7 and Fedora (starting f22).
 
 ## Debian
+_updated_: 2018-08
+
+* Debian has official packages in many versions, see https://packages.debian.org/search?keywords=burp
 
 _updated_: 2016-06
 
