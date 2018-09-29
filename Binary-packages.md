@@ -24,9 +24,9 @@ Content:
 
 ## RHEL, CentOS and Fedora
  
-_updated_: 2018-02
+_updated_: 2018-09
 
-burp is not supplid by Red Hat Entreprise Linux distribution (nor derivatives like CentOS).  
+burp is not available within Red Hat Entreprise Linux distribution (nor derivatives like CentOS).  
 However, alternate yum channels/repo provide it:
 
 * EPEL (Extra Packages for Enterprise Linux):  
@@ -47,14 +47,14 @@ However, alternate yum channels/repo provide it:
     see https://bugzilla.redhat.com/show_bug.cgi?id=1318814
 
 
-* An unofficial Fedora/EPEL/COPR yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  that provides _stable_ releases:
-    As of 2018-02, it provides:
+* Unofficial Fedora/EPEL/COPR yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  that provides _stable_ releases:
+    As of 2018-09, it provides:
     * 1.4.40 `burp-client` and `burp-server` packages for el**5** (since missing in EPEL for el5),
-    * 2.0.54 burp**2**-client and burp**2**-server packages for el5, el6, el7 and Fedora (starting f22).
+    * 2.1.32 burp**2**-client and burp**2**-server packages for el5, el6, el7 and Fedora (starting f22).
 
-* Other unofficial Fedora/EPEL/COPR yum channel that provides the __latest__ releases: https://copr.fedorainfracloud.org/coprs/yopito/burp2-latest/
-    As of 2018-02, it provides:
-    * 2.1.28 burp**2**-client and burp**2**-server packages for el6, el7 and Fedora (starting f22).
+*Unofficial Fedora/EPEL/COPR yum channel that provides the __latest__ releases: https://copr.fedorainfracloud.org/coprs/yopito/burp2-latest/
+    As of 2018-09, it provides:
+    * 2.2.10 burp**2**-client and burp**2**-server packages for el6, el7 and Fedora (starting f22).
 
 ## Debian
 _updated_: 2018-08
@@ -94,12 +94,12 @@ _updated_: 2018-02-28
 
 ## VoidLinux 
 
-_updated_: 2018-02
+_updated_: 2018-09
 
 The Official XBPS repository of this distribution (http://repo.voidlinux.eu) provides both:
 
 * 1.4.40 `burp-client` and `burp-server` packages (__old__ stable),
-* 2.1.26 `burp2-client` and `burp2-server` packages (__latest__ release, not stable)
+* 2.1.32 `burp2-client` and `burp2-server` packages (__latest__ release, not stable)
 
 ## ArchLinux
 
