@@ -19,10 +19,21 @@ Collections of scripts to perform tasks such as remove client and revoke certifi
 
 https://github.com/josvo/burp-scripts
 
-A better timer-script
-=====================
+Better Burp Timer Script
+========================
 
-timer-script written in python with some different behaviour than the built-in one.
+Timer script written in Python with some different behaviour than the built-in one. Backup decision can depend on:
+* whether it is the first backup for the client (and thus traffic-heavy);
+* whether the previous backup was interrupted and then continued (and thus not atomic);
+* whether the client is in the local LAN;
+* ... or in a particular subnet;
+* current time of day;
+* current day of week;
+* age of prior backup;
+* time of prior backup (e.g. before 7 AM yesterday);
+* any logical combination of the above.
+
+By combining several rules you can save your bandwidth by moving backups to most convenient time and location possible, but fallback to less convenient time if backups for some user do not happen for some time (e.g. when user is on a business trip and falls between the rules).
 
 https://github.com/qm2k/bbts
 
