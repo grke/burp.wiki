@@ -72,3 +72,4 @@ wmic
 wmic process where name='cmd.exe' delete
 ```
 
+Also I have noticed some network issue with one of the laptops when working with wireless, try to upgrade wifi driver or us ethernet.
