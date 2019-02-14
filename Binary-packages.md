@@ -37,7 +37,7 @@ However, alternate yum channels/repo provide it:
     * 2.x burp**2**-client and burp**2**-server packages are not yet provided, waiting for their inclusion:  
         see opened request here: https://bugzilla.redhat.com/show_bug.cgi?id=1318814
     * there is an opened request to add burp 1.x in EPEL for el5:  
-        see opened request (since 2016-03): ttps://bugzilla.redhat.com/show_bug.cgi?id=1318967
+        see opened request (since 2016-03): https://bugzilla.redhat.com/show_bug.cgi?id=1318967
 
 * Fedora: burp 1.x is available in Fedora since Fedora 22.  
     See its overall packaging status page details (both Fedora and EPEL):  
@@ -50,7 +50,7 @@ However, alternate yum channels/repo provide it:
 * Unofficial Fedora/EPEL/COPR yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  that provides _stable_ releases:
     As of 2018-09, it provides:
     * 1.4.40 `burp-client` and `burp-server` packages for el**5** (since missing in EPEL for el5),
-    * 2.1.32 burp**2**-client and burp**2**-server packages for el5, el6, el7 and Fedora (starting f22).
+    * 2.2.16 burp**2**-client and burp**2**-server packages for el5, el6, el7 and Fedora (starting f22).
 
 *Unofficial Fedora/EPEL/COPR yum channel that provides the __latest__ releases: https://copr.fedorainfracloud.org/coprs/yopito/burp2-latest/
     As of 2018-09, it provides:
