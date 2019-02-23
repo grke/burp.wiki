@@ -18,7 +18,6 @@ https://galaxy.ansible.com/CoffeeITWorks/burp2_server/
 
 Features: 
 
-* Configure Burp UI Agent
 * Configure burp restore service
 * Configure Burp manual delete
 * Configure Burp Autoupgrade
@@ -48,6 +47,12 @@ https://github.com/CoffeeITWorks/ansible_burpui_server
 It allows to configure all features of burpui, also standalone and multi-agent mode.
 Support python2 and 3, Debian, Ubuntu, Centos7.
 Tests if burpui is working after setup.
+
+### ansible_burpui_agent
+
+https://galaxy.ansible.com/CoffeeITWorks/ansible_burpui_agent
+
+Setups [burp-ui agent](https://burp-ui.readthedocs.io/en/latest/buiagent.html) on an burp-server, you can use without ansible role to setup burp-server too, but I (pablodav) recommend to use the ansible role to setup burp-server.
 
 ### ansible_burp2_client
 
