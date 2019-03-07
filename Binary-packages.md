@@ -24,7 +24,7 @@ Content:
 
 ## RHEL, CentOS and Fedora
  
-_updated_: 2018-09
+_updated_: 2019-03
 
 burp is not available within Red Hat Entreprise Linux distribution (nor derivatives like CentOS).  
 However, alternate yum channels/repo provide it:
@@ -48,13 +48,13 @@ However, alternate yum channels/repo provide it:
 
 
 * Unofficial Fedora/EPEL/COPR yum channel from yopito: https://copr.fedorainfracloud.org/coprs/yopito/burp2/  that provides _stable_ releases:
-    As of 2018-09, it provides:
+    As of 2019-03, it provides:
     * 1.4.40 `burp-client` and `burp-server` packages for el**5** (since missing in EPEL for el5),
-    * 2.2.16 burp**2**-client and burp**2**-server packages for el5, el6, el7 and Fedora (starting f22).
+    * 2.2.18 burp**2**-client and burp**2**-server packages for el5, el6, el7 and Fedora (starting f22).
 
-*Unofficial Fedora/EPEL/COPR yum channel that provides the __latest__ releases: https://copr.fedorainfracloud.org/coprs/yopito/burp2-latest/
-    As of 2018-09, it provides:
-    * 2.2.10 burp**2**-client and burp**2**-server packages for el6, el7 and Fedora (starting f22).
+* Unofficial Fedora/EPEL/COPR yum channel that provides the __latest__ releases: https://copr.fedorainfracloud.org/coprs/yopito/burp2-latest/
+    As of 2019-03, it provides:
+    * 2.3.2 burp**2**-client and burp**2**-server packages for el6, el7 and Fedora (starting f22).
 
 ## Debian
 _updated_: 2018-08
