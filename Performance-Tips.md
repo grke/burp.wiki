@@ -15,6 +15,18 @@ On Linux, it is recommended to use *ext4* in your storage directory and of cours
 
 Use `noatime` in your mount options in *fstab*
 
+Example:
+
+    /dev/mapper/vg_storage-lv_storage  /storage ext4   defaults,nobarrier,noatime  0  2
+
+In this example I'm also use `nobarrier` due to the fact I have a dedicated hardware RAID with battery, but it also could benefit your performance.
+
+Disable the journal:
+
+    tune2fs -O ^has_journal /dev/mapper/vg_storage-lv_storage
+
+See more: https://wiki.archlinux.org/index.php/ext4 and https://cromwell-intl.com/open-source/performance-tuning/file-systems.html
+
 Longer story
 ------------
 
