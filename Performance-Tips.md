@@ -21,7 +21,7 @@ Example:
 
 In this example I'm also use `nobarrier` due to the fact I have a dedicated hardware RAID with battery, but it also could benefit your performance.
 
-Disable the journal:
+Disable the journal (be careful, only use it on a very safe device with UPS and stable IO):
 
     tune2fs -O ^has_journal /dev/mapper/vg_storage-lv_storage
 
