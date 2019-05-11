@@ -9,6 +9,10 @@ The intention of it is to make easier the deployments / maintenance / upgrades o
 
 On every release of each project I review all settings and try to ensure the deploy will work for upgrades, etc.
 
+See this quickstart:
+
+https://github.com/CoffeeITWorks/ansible_burp2_server/blob/develop/resources/quickstart/Quickstart.md
+
 Here is the list of roles done for burp:
 
 ### ansible_burp2_server
