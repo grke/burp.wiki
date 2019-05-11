@@ -75,7 +75,7 @@ Hardware resources
 ==================
 
 * Have at least 2 CPU cores. (1 per children)
-* Have at lease 4 Gb of RAM in server (burp itself uses only few Mb, something between 20 and 50Mb depending on max_children settings, but for disk CACHE when using librsync=1 is recommended to have more RAM because burp will read and write thousand of small files, and if you are using NAS it is recommended to have more either to allocate more in cache and speed up more phase4).
+* Have at least 4 Gb of RAM in server (burp itself uses only few Mb, something between 20 and 50Mb depending on max_children settings, but for disk CACHE when using librsync=1 is recommended to have more RAM because burp will read and write thousand of small files, and if you are using NAS it is recommended to have more either to allocate more in cache and speed up more phase4). In very large deployments with something around 2Tb or more in storage, add more RAM like 8GB or 16Gb to allow the filesystem use more cache.
 
 Optional compile time improvements
 ==================================
