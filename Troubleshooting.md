@@ -1,6 +1,6 @@
 
 Troubleshooting certificates issues
-===================================
+-----------------------------------
 
 Is good to carefully read the oficial documentation and undertand how the certificates process works.
 
@@ -128,8 +128,54 @@ sudo rm /etc/burp/CA/clientname.c*
 
 Another solution is to get old client certs from backup, see [Recreation of burp client...](https://github.com/grke/burp/wiki/UNIX-burp-client-tips#recreation-of-burp-client-configuration-so-you-can-access-its-backup-data)
 
+Troubleshooting stuck finishing state
+-------------------------------------
+
+You could receive an email with this message:
+
+```
+error in check_for_rubble()
+```
+
+And see on client log:
+
+```
+main socket: unexpected command in asfd_simple_loop(), called from maybe_check_timer(): e:0041:Now finalising previous backup of client. Please try again later.
+```
+
+Then on server you see this:
+
+```shell
+
+# My storage directory is in /storage/burp/data
+root@servername# cd /storage/burp/data/clientname
+
+# See the folders and files
+/storage/burp/data/clientname# ls
+0000526 2019-06-11 08:43:05 -0300  0000540 2019-06-29 11:03:08 -0300  0000543 2019-07-09 09:23:05 -0300  0000546 2019-07-12 09:43:09 -0300
+0000533 2019-06-20 08:23:19 -0300  0000541 2019-06-30 16:43:07 -0300  0000544 2019-07-10 10:23:06 -0300  current
+0000539 2019-06-28 08:23:10 -0300  0000542 2019-07-08 09:43:32 -0300  0000545 2019-07-11 10:23:07 -0300  finishing
+
+# see you have stuck finishing link:
+root@servername:/storage/burp/data/clientname# file finishing
+finishing: symbolic link to 0000546 2019-07-12 09:43:09 -0300
+
+# See there is no burp process
+root@servername:/storage/burp/data/clientname# lsof | grep clientname
+bash      31378             root  cwd       DIR              252,0     4096  5637217412 /storage/burp/data/clientname
+lsof      31417             root  cwd       DIR              252,0     4096  5637217412 /storage/burp/data/clientname
+grep      31418             root  cwd       DIR              252,0     4096  5637217412 /storage/burp/data/clientname
+lsof      31419             root  cwd       DIR              252,0     4096  5637217412 /storage/burp/data/clientname
+
+# Delete them:
+root@servername:/storage/burp/data/clientname# rm -rf finishing
+root@servername:/storage/burp/data/clientname# rm -rf 0000546\ 2019-07-12\ 09\:43\:09\ -0300/
+
+
+```
+
 Troubleshooting Windows clients
-===============================
+-------------------------------
 
 Windows has some specific components like VSS and the task scheduler was acknowledged to have its own problems, so we will dedicate a new wiki page for their own problems: 
 
