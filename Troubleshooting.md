@@ -143,6 +143,8 @@ And see on client log:
 main socket: unexpected command in asfd_simple_loop(), called from maybe_check_timer(): e:0041:Now finalising previous backup of client. Please try again later.
 ```
 
+* Warning, before starting with these steps it is recommended to stop all burp processes on server and fsck your filesystem*
+
 Then on server you see this:
 
 ```shell
@@ -167,12 +169,21 @@ lsof      31417             root  cwd       DIR              252,0     4096  563
 grep      31418             root  cwd       DIR              252,0     4096  5637217412 /storage/burp/data/clientname
 lsof      31419             root  cwd       DIR              252,0     4096  5637217412 /storage/burp/data/clientname
 
+# See log on server:
+
+tail finishing/log
+--- omitted lines ---
+Problem with prior backup. Please check the client log on the server.2019-07-16 09:23:06 -0300: burp[790] MESSAGE: Running notify script
+
 # Delete them:
+# Delete also 000545 in this case due to the fact it is not part of the latest backup
 root@servername:/storage/burp/data/clientname# rm -rf finishing
 root@servername:/storage/burp/data/clientname# rm -rf 0000546\ 2019-07-12\ 09\:43\:09\ -0300/
-
-
+root@servername:/storage/burp/data/clientname# rm -rf 0000545\ 2019-07-11\ 10\:23\:07\ -0300/
 ```
+
+If this doesn't works, it is probably some other error with filesystem, and you could require to delete all your backups and start again.
+This is not common at all, it only happened in my case with a server that uses disk through iscsi to connect to a NAS, and the NAS had power breakout during operation, so we had this corrupt client.
 
 Troubleshooting Windows clients
 -------------------------------
