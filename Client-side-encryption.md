@@ -6,7 +6,7 @@ This page is about an optional client-side encryption of backed-up data. Additio
 
 Option `encryption_password` needs to be set in client configuration options in order to enable built-in client-side encryption. Some caveats:
 * File names are not encrypted.
-* Delta differencing stops working (whole file is transferred and stored even of one byte is changed).
+* Delta differencing stops working (whole file is transferred and stored even if one byte is changed).
 * Decryption of files without BURP can be difficult (but not impossible).
 
 # Encryption using EncFS
