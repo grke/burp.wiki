@@ -57,7 +57,7 @@ Burp settings
 
 These are some of the burp settings you can use to improve the performance.
 
-* `librsync=1` - It will send small files over network, improving speed when sending files, and uses less disk on each version, so it is recommended to have it enabled, but there is also some more things to know about it: It will slowdown performance in `phase4` so it is very recommended to have small amount of children processes `max_children=2` when enabling *librsync*.
+* `librsync=1` - It will send small files over network, improving speed when sending files, and uses less disk on each version, so it is recommended to have it enabled, but there is also some more things to know about it: It will slowdown performance in `phase4` so it is very recommended to have small amount of children processes `max_children=2` when enabling *librsync*. Don't use librsync if you have a very fast network.
 
 * `manual_delete=[path]` - and set cron task to clean this path once a day at least. It will improve a lot `phase4` when using `librsync` and when having slow disks, because will not delete old backup in this phase, instead it will move files to path -- IMPORTANT: To have the improvement, this path should be on same filesystem as `directory` path. The cron task is automatically set when using ansible_burp2_server role, see: https://github.com/grke/burp/wiki/Automated-deploy-and-maintenance. 
 
